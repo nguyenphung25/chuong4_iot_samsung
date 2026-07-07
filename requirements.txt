@@ -1,0 +1,12 @@
+# Cài trong venv: python -m pip install -r requirements.txt
+# GPIO Zero / psutil cũng có thể được cài từ apt trên Raspberry Pi OS.
+gpiozero>=2.0
+psutil>=5.9
+spidev>=3.6
+numpy>=1.24
+matplotlib>=3.7
+adafruit-blinka>=8.0
+adafruit-circuitpython-dht>=4.0
+sounddevice>=0.4
+wavio>=0.0.9
+openai>=1.0

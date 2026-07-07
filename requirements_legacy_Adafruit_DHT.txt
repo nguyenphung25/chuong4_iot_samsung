@@ -1,0 +1,3 @@
+# Dành riêng cho temp_visualization_legacy_Adafruit_DHT.py.
+# Thư viện này cũ và có thể không hỗ trợ Python/Raspberry Pi OS mới.
+Adafruit_DHT
